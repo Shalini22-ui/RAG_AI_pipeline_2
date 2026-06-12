@@ -1,1 +1,0 @@
-Deep learning works with artificial neurons which work like brain cells while training using semi-supervised technique which trains model using few data with models while train on predict on very large amount of real world data.

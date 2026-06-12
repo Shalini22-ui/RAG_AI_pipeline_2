@@ -1,2 +1,0 @@
-Machine learning is a field of artificial intelligence that focuses on learning from data.
-Neural networks are a subset of machine learning models inspired by the human brain.
